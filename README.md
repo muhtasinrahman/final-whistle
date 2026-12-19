@@ -5,6 +5,7 @@ A MySQL football match event database that records goals, substitutions, red car
 ## Files
 
 - [Final_Whistle_Run_Once.sql](Final_Whistle_Run_Once.sql): complete schema, stored procedures, timeline view, synthetic demonstration data and index comparison.
+- [Final_Whistle_Report_With_Screenshots.docx](Final_Whistle_Report_With_Screenshots.docx): database design and performance report, including the entity relationship diagram, supplied execution screenshots and group details.
 
 ## Database design
 
@@ -65,4 +66,11 @@ The script creates a temporary benchmark table with 100,000 rows across 1,000 sy
 
 ## Project materials
 
-This repository contains the available SQL source and its documentation. A separate Final Whistle course report and genuine execution screenshots are not included in this upload.
+The course report contains database design, transaction and replay logic, performance analysis, an entity relationship diagram and the supplied MySQL execution evidence. Its cover clearly identifies this repository: https://github.com/muhtasinrahman/final-whistle.
+
+**Group leader:** RAHMAN G M MUHTASIN  
+**Member:** OUSSAMA BOUNA  
+**Major:** CST  
+**University:** Nanjing University of Information Science and Technology
+
+The student IDs are included on the report cover. The submission date remains to be filled in.
